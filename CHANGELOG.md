@@ -6,6 +6,30 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-18
+
+Compatibility pass for DSH `0.2.2-rc.5` (DSH NEXT `2.0.24-next`).
+
+### Changed
+
+- `scripts/check-dsh.mjs` supports the new ASAR install layout
+  (`resources/app.asar`): plain Node cannot read inside the archive, so when it
+  detects an ASAR install it re-executes itself through `DSH_NODE_EXECUTABLE`
+  (default `DSH NEXT.exe`) with `ELECTRON_RUN_AS_NODE=1`. It also reads
+  `DSH_INSTALL_DIR` directly.
+- MCP `clientInfo` version follows the package (`0.1.2`).
+
+### Verified against DSH 0.2.2-rc.5
+
+No API change was needed: all five tool definitions pass the 0.2.2-rc.5
+schema-subset validator; `tools.register(definition, options)` with
+`output { schema, render }`, `systemPrompt.section({ name, order, text })`,
+`ctx.effect()` / `ctx.on('dispose')`, and the Loader 1.1 `cordis.patch.yml`
+`insert` rows keep their contracts. Upgrade guides reviewed:
+`plugin-engines-dsh`, `conditional-tools` (no `system-prompt/assemble` tool
+filtering), `working-directory` (the plugin does not read `session.header.cwd`),
+`cordis-loader-entry-trees` (patch files unchanged).
+
 ## [0.1.1] - 2026-11-09
 
 Compatibility pass for the DSH 0.2.1 / 0.2.2 line (upstream latest: `0.2.2-rc.1`).

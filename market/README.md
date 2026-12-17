@@ -17,6 +17,7 @@ The content to use is prepared in [`awesome-dsh-plugin-entry.yml`](awesome-dsh-p
 | 2026-10-27 | Submitted [PR #9710](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/9710) — one entry file, no other entries touched. |
 | 2026-10-27 | **Merged** at `2026-10-27T17:02:05Z` (merge commit `d527132`); entry is live at `data/plugins/Making-acid__dsh-synthv-studio.yml`. |
 | 2026-11-09 | `v0.1.1` pushed to `main` (DSH 0.2.1/0.2.2 compatibility). No new PR needed — entries carry no version, and the market reads the repository. |
+| 2026-12-18 | `0.1.2` pushed to `main` (DSH `0.2.2-rc.5` compatibility pass). |
 
 ## Version updates after listing
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-synthv-studio",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "DSH plugin for a local Synthesizer V Studio 2 Pro: discovery, a persistent in-app Lua bridge, vocal composition, advanced editing, and DAW (VST3/ARA + MIDI) integration.",
   "type": "module",
   "main": "lib/index.js",

@@ -28,7 +28,7 @@ the only authority for project state.
 - **Synthesizer V Studio 2 Pro 2.1.2 or newer**, installed normally, with a
   project open. Verified with 2.2.1.
 - **DeepSeek Harness with `dsh` ≥ 0.2.0-rc.2** (verified on the 0.2.0-rc.2 runtime shipped
-  with DSH Desktop Next 2.0.17-next, and against the 0.2.2-rc.1 plugin contracts).
+  with DSH Desktop Next 2.0.17-next, and against DSH `0.2.2-rc.5` / DSH NEXT 2.0.24-next).
 - Node.js 20+ available to the DSH Host (the bundled bridge server is a plain
   Node script). Note that DSH itself requires Node ≥ 24.9 from 0.2.2 on.
 - Optionally any VST3 host (REAPER, Zrythm, Cubase, Studio One, …) for DAW work.

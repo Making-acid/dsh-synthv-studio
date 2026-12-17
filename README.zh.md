@@ -24,7 +24,7 @@ Synthesizer V Studio 2 Pro 没有对外 API，只提供**应用内 Lua 脚本**�
 - **Windows 10/11**（在 Windows 11 上开发与验证；发现逻辑和 DAW 探测是 Windows 专用）。
 - **Synthesizer V Studio 2 Pro 2.1.2 或更新版本**，正常安装并打开一个工程；实测 2.2.1。
 - **DSH 运行时 `dsh` ≥ 0.2.0-rc.2**（实测 DSH Desktop Next 2.0.17-next 自带的 0.2.0-rc.2，
-  并已对照 0.2.2-rc.1 的插件契约逐项核对）。
+  并已对照 DSH `0.2.2-rc.5` / DSH NEXT 2.0.24-next 的插件契约逐项核对）。
 - Host 可用的 **Node.js 20+**（内置桥服务端是一个普通 Node 脚本）；注意 DSH 0.2.2 起宿主自身要求 Node ≥ 24.9。
 - 可选：任意 VST3 宿主（REAPER、Zrythm、Cubase、Studio One…）用于 DAW 编曲。
 
